@@ -1,0 +1,4 @@
+{
+  "P001": {"patient_id": "P001", "name": "Alex Example", "city": "Demo City", "age": 28, "gender": "Other", "height": 1.75, "weight": 70},
+  "P002": {"patient_id": "P002", "name": "Sam Sample", "city": "Sample Town", "age": 35, "gender": "Female", "height": 1.6, "weight": 60}
+}
